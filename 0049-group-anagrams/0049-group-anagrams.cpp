@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        map<string,vector<string>> m;
+        unordered_map<string,vector<string>> m;
         for (auto x:strs)
         {
             string temp=x;
