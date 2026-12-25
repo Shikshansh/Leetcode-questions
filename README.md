@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikshansh/Leetcode-questions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Shikshansh/Leetcode-questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/Shikshansh/Leetcode-questions/tree/main/0075-sort-colors/) | Medium |
 | [0162-find-peak-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
@@ -20,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/Shikshansh/Leetcode-questions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
@@ -34,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 ## Divide and Conquer
@@ -67,5 +70,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
