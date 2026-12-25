@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/Shikshansh/Leetcode-questions/tree/main/0075-sort-colors/) | Medium |
 | [0162-find-peak-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/Shikshansh/Leetcode-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/Shikshansh/Leetcode-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,4 +74,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Shikshansh/Leetcode-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 <!---LeetCode Topics End-->
