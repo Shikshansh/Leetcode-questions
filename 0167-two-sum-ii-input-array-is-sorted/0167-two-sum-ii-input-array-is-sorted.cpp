@@ -7,8 +7,7 @@ public:
         {
             if(nums[l]+nums[h]==t)
             {
-                vector<int> v={l+1,h+1};
-                return v;
+                return {l+1,h+1};
             }
             else if(nums[l]+nums[h]<t)
             {
