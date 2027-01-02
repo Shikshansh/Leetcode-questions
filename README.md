@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/Shikshansh/Leetcode-questions/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/Shikshansh/Leetcode-questions/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikshansh/Leetcode-questions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0041-first-missing-positive](https://github.com/Shikshansh/Leetcode-questions/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Shikshansh/Leetcode-questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/Shikshansh/Leetcode-questions/tree/main/0075-sort-colors/) | Medium |
@@ -50,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shikshansh/Leetcode-questions/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/Shikshansh/Leetcode-questions/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/Shikshansh/Leetcode-questions/tree/main/0205-isomorphic-strings/) | Easy |
