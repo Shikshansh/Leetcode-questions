@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/Shikshansh/Leetcode-questions/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
+| [0205-isomorphic-strings](https://github.com/Shikshansh/Leetcode-questions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Shikshansh/Leetcode-questions/tree/main/0290-word-pattern/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shikshansh/Leetcode-questions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
@@ -90,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
+| [0205-isomorphic-strings](https://github.com/Shikshansh/Leetcode-questions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Shikshansh/Leetcode-questions/tree/main/0290-word-pattern/) | Easy |
 ## Prefix Sum
