@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/Shikshansh/Leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/Shikshansh/Leetcode-questions/tree/main/0290-word-pattern/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shikshansh/Leetcode-questions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Shikshansh/Leetcode-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Shikshansh/Leetcode-questions/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
@@ -90,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Shikshansh/Leetcode-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Shikshansh/Leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/Shikshansh/Leetcode-questions/tree/main/0290-word-pattern/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
